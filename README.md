@@ -1,16 +1,67 @@
-# React + Vite
+# 🎓 Smart Admission – Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Student Management System designed to simplify student registration, attendance tracking, fee management, and academic performance monitoring.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Student Registration
+- Student Details Management
+- Search, Edit and Delete Student Records
+- Daily Attendance Management
+- Attendance History
+- Monthly Attendance Reports
+- Student Fees Management
+- Student Marks Management
+- Student Dashboard
+- Login and Signup Interface
+- Forgot Password Option
+- Multi-language Support
+- Responsive User Interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Local Storage
 
-## Expanding the ESLint configuration
+## 💻 Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   `git clone https://github.com/avulapujitha-dev/Smart-Admission-Student-Management-System.git`
+
+2. Open the project folder:
+
+   `cd Smart-Admission-Student-Management-System`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL displayed in the terminal.
+
+## 📂 Project Structure
+
+- `src/` – React components and application styles
+- `public/` – Public assets
+- `package.json` – Project dependencies and scripts
+
+## 👩‍💻 Developer
+
+**Pujitha Avula**
+
+GitHub: https://github.com/avulapujitha-dev
+
+## 📌 Note
+
+This project is developed for learning and demonstration purposes. Student records are stored using browser Local Storage. Login, signup, and password reset are currently interface demonstrations and do not provide real authentication.
+
+---
+© 2026 Smart Admission. All Rights Reserved.
